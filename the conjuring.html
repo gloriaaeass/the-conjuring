@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Conjuring - GSC Style</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f5f5f5;
+    }
+    .movie-header {
+      background-color: #000;
+      color: #fff;
+      padding: 30px 0;
+      text-align: center;
+    }
+    .movie-card {
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .showtime-btn {
+      margin: 5px 10px 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">GSC Cinema</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+	
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+    
+        <li class="nav-item">
+          <form class="d-flex ms-3">
+            <input class="form-control form-control-sm me-2" type="search" placeholder="Search" />
+            <button class="btn btn-sm btn-outline-light" type="submit">Go</button>
+          </form>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<header class="movie-header">
+    <h1>The Conjuring 2</h1>
+    <p>Horror | Thriller | Mystery</p>
+  </header>
+
+  <div class="container my-5">
+
+    <div class="movie-card row align-items-center">
+     
+      <div class="col-md-4">
+        <img src="image/conjuring2.jpg" alt="The Conjuring Poster" class="img-fluid rounded">
+      </div>
+
+      <div class="col-md-8">
+        <h3>Synopsis</h3>
+        <p>
+          Paranormal investigators Ed and Lorraine Warren help a family terrorized by a dark spirit in their farmhouse. 
+          This case becomes one of their most chilling and well-documented paranormal events.
+        </p>
+
+        <ul class="list-group mb-3">
+          <li class="list-group-item"><strong>Release Date:</strong> September 27, 2025</li>
+          <li class="list-group-item"><strong>Cast:</strong> Vera Farmiga, Patrick Wilson, Ron Livingston, Lili Taylor</li>
+          <li class="list-group-item"><strong>Director:</strong> James Wan</li>
+          <li class="list-group-item"><strong>Language:</strong> English</li>
+          <li class="list-group-item"><strong>IMDb:</strong> <a href="https://www.imdb.com/title/tt1457767/" target="_blank">The Conjuring (IMDb)</a></li>
+        </ul>
+
+        <h5>Showtimes</h5>
+        <div>
+          <button class="btn btn-outline-primary showtime-btn">2:00 PM</button>
+          <button class="btn btn-outline-primary showtime-btn">5:00 PM</button>
+          <button class="btn btn-outline-primary showtime-btn">8:00 PM</button>
+          <button class="btn btn-outline-primary showtime-btn">11:00 PM</button>
+    </div>
+
+  </div>
+  
+  <!-- Optional JavaScript; choose one of the two! -->
+
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <!-- Option 2: Separate Popper and Bootstrap JS -->
+    <!--
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    -->
+
+</body>
+</html>
